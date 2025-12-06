@@ -1,0 +1,13 @@
+{
+  "name": "esm-conversion",
+  "version": "1.0.0",
+  "description": "Advanced JavaScript: Converting CommonJS to ES6 Modules",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Ryan Appel",
+  "license": "ISC",
+  "type": "commonjs"
+}

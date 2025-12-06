@@ -1,4 +1,6 @@
 
+// todo: Convert to ES6 module syntax (Named exports)
+
 const trainHero = hero => {
     const { level, strength, agility, wisdom } = hero
 

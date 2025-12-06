@@ -1,4 +1,6 @@
 
+// todo: Convert to ES6 module syntax (Default export)
+
 const world = {
     name: 'Eldermyst',
     dangerLevel: 'High',

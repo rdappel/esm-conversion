@@ -1,7 +1,8 @@
 
+// todo: Convert to ES6 module syntax
 const world = require('./world')
-
 const { trainHero, calculatePowerLevel } = require('./hero-utils')
+
 
 console.log('=== Realm Status ===')
 console.log(`World: ${world.name}`)
