@@ -1,24 +1,18 @@
-// hero-utils.js
 
 const trainHero = hero => {
-    // Training boosts stats slightly, capped to keep it simple
+    const { level, strength, agility, wisdom } = hero
+
     return {
         ...hero,
-        level: hero.level + 1,
-        strength: hero.strength + 2,
-        agility: hero.agility + 1,
-        wisdom: hero.wisdom + 1
+        level: level + 1,
+        strength: strength + 2,
+        agility: agility + 1,
+        wisdom: wisdom + 1
     }
 }
 
-const calculatePowerLevel = hero => {
-    // Silly but fun RPG math
-    return (
-        hero.level * 5 +
-        hero.strength * 2 +
-        hero.agility * 1.5 +
-        hero.wisdom
-    )
+const calculatePowerLevel = ({ level, strength, agility, wisdom }) => {
+    return level * 5 + strength * 2 + agility * 1.5 + wisdom
 }
 
 module.exports = {
